@@ -1,0 +1,32 @@
+## .NET build artifacts
+bin/
+obj/
+
+## Visual Studio / VS Code
+.vs/
+*.user
+*.suo
+*.userprefs
+
+## Logs
+*.log
+logs/
+
+## Node / Angular
+node_modules/
+dist/
+
+## Environment / secrets
+*.env
+*.env.*
+*.secret.json
+*.secrets.json
+
+## IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/mcp.json
+

@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+.app-header {
+  background: #1a237e;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.app-header h1 { margin: 0; font-size: 1.25rem; }
+.app-header nav { display: flex; gap: 1rem; }
+.app-header a { color: rgba(255,255,255,0.9); text-decoration: none; }
+.app-header a:hover, .app-header a.active { color: white; text-decoration: underline; }
+.app-main { padding: 1.5rem; }

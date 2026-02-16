@@ -1,0 +1,17 @@
+<aside class="sidebar" [class.collapsed]="!isOpen()">
+  <button type="button" class="toggle-btn" (click)="toggle()" [attr.aria-label]="isOpen() ? 'Collapse navigation' : 'Expand navigation'">
+    <svg class="toggle-icon" viewBox="0 0 24 24" [attr.aria-hidden]="true">
+      <path fill="currentColor" [attr.d]="isOpen() ? 'M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z' : 'M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z'"/>
+    </svg>
+  </button>
+  <nav class="nav">
+    <a *ngFor="let item of navItems" [routerLink]="item.route" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: item.route === '' }" class="nav-link" [attr.title]="item.label">
+      <span class="nav-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path [attr.d]="item.icon"/>
+        </svg>
+      </span>
+      <span class="nav-label">{{ item.label }}</span>
+    </a>
+  </nav>
+</aside>
